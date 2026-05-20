@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Training Center</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header/Navbar -->
+    <header class="bg-blue-700 text-white shadow-md fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center p-4">
+
+            <h1 class="text-2xl font-bold">
+                Skill Academy
+            </h1>
+
+            <nav>
+                <ul class="flex gap-6 font-medium">
+                    <li>
+                        <a href="#home" class="hover:text-yellow-300 transition">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#courses" class="hover:text-yellow-300 transition">
+                            Courses
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#footer" class="hover:text-yellow-300 transition">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="h-screen bg-cover bg-center flex items-center justify-center text-center text-white"
+        style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200');">
+
+        <div class="bg-black bg-opacity-60 p-10 rounded-xl max-w-2xl">
+            <h2 class="text-5xl font-bold mb-4">
+                Build Your Future With Us
+            </h2>
+
+            <p class="text-lg mb-6">
+                Learn modern skills and become job ready with our professional training programs.
+            </p>
+
+            <a href="#courses"
+                class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+                Enroll Now
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-20 px-6">
+
+        <div class="container mx-auto">
+
+            <h2 class="text-4xl font-bold text-center mb-12 text-blue-700">
+                Our Courses
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Beginner Course -->
+                <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+                    <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                        Beginner Course
+                    </h3>
+
+                    <p class="mb-2">
+                        <span class="font-semibold">Duration:</span> 2 Months
+                    </p>
+
+                    <p class="mb-2">
+                        <span class="font-semibold">Fee:</span> $100
+                    </p>
+
+                    <p class="text-gray-600">
+                        Perfect for students who are starting their learning journey.
+                    </p>
+                </div>
+
+                <!-- Intermediate Course -->
+                <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+                    <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                        Intermediate Course
+                    </h3>
+
+                    <p class="mb-2">
+                        <span class="font-semibold">Duration:</span> 4 Months
+                    </p>
+
+                    <p class="mb-2">
+                        <span class="font-semibold">Fee:</span> $200
+                    </p>
+
+                    <p class="text-gray-600">
+                        Improve your practical skills with real-world projects and training.
+                    </p>
+                </div>
+
+                <!-- Advanced Course -->
+                <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+                    <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                        Advanced Course
+                    </h3>
+
+                    <p class="mb-2">
+                        <span class="font-semibold">Duration:</span> 6 Months
+                    </p>
+
+                    <p class="mb-2">
+                        <span class="font-semibold">Fee:</span> $350
+                    </p>
+
+                    <p class="text-gray-600">
+                        Master advanced concepts and prepare yourself for professional careers.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-blue-700 text-white py-8">
+
+        <div class="container mx-auto text-center">
+
+            <h3 class="text-2xl font-bold mb-4">
+                Skill Academy
+            </h3>
+
+            <div class="flex justify-center gap-6 mb-4">
+                <a href="#home" class="hover:text-yellow-300">
+                    Home
+                </a>
+
+                <a href="#courses" class="hover:text-yellow-300">
+                    Courses
+                </a>
+
+                <a href="#footer" class="hover:text-yellow-300">
+                    Contact
+                </a>
+            </div>
+
+            <p>
+                © 2026 Skill Academy. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
